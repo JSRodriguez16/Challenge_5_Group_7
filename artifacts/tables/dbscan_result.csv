@@ -1,0 +1,2 @@
+algorithm,representation,eps,min_samples,silhouette_mean,davies_bouldin_mean,calinski_harabasz_mean,noise_fraction_mean,ari_mean
+DBSCAN,pca90,1.7937539592271734,20,0.1800388199252005,1.7169625685259053,2182.701178814603,0.0298,0.010773003457696544
